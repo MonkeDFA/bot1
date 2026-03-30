@@ -1,0 +1,73 @@
+{
+  "guilds": {
+    "1488132211172704291": {
+      "materials": [],
+      "carts": {},
+      "giveaways": {},
+      "drops": {},
+      "invite_tracking": {
+        "member_invites": {},
+        "member_inviter": {}
+      },
+      "settings": {
+        "shop_name": "Spooky's Shop",
+        "currency_symbol": "₪",
+        "cart_public": true,
+        "ticket_settings": {
+          "staff_role_id": null,
+          "category_id": 1488272205887443116,
+          "panel_channel_id": 1488132212246450237,
+          "image_url": "https://cdn.discordapp.com/embed/avatars/0.png",
+          "panel_title": "Spooky's Bots - יצירת טיקט",
+          "panel_description": "ברוכים הבאים למערכת הטיקטים! לפניכם מספר קטגוריות - אנא בחרו את הקטגוריה המתאימה ביותר לפנייתכם.",
+          "panel_footer": "Powered by Spooky"
+        },
+        "ticket_categories": [
+          {
+            "key": "materials",
+            "label": "קניית חומרים/פאקגים/נשקים",
+            "emoji": "💸"
+          },
+          {
+            "key": "staff_req",
+            "label": "בקשה לצוות טיקטים",
+            "emoji": "🤕"
+          },
+          {
+            "key": "prize",
+            "label": "זכייה",
+            "emoji": "🏆"
+          },
+          {
+            "key": "question",
+            "label": "שאלה",
+            "emoji": "❓"
+          }
+        ],
+        "welcome_settings": {
+          "enabled": true,
+          "name": "Spooky's Shop",
+          "channel_id": null
+        },
+        "verify_settings": {
+          "enabled": true,
+          "name": "Spooky's Shop",
+          "verified_role_id": null,
+          "panel_channel_id": null,
+          "description": "בכדי להשלים את האימות נא ללחוץ על הכפתור למטה",
+          "button_label": "אימות"
+        },
+        "log_settings": {
+          "category_id": 1488272206986350643,
+          "verify_log_channel_id": 1488272221225881721,
+          "ticket_log_channel_id": 1488272222341562594,
+          "member_log_channel_id": 1488272224006963322
+        },
+        "invite_settings": {
+          "enabled": true,
+          "channel_id": 1488272224006963322
+        }
+      }
+    }
+  }
+}
